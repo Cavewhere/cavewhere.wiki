@@ -58,4 +58,4 @@ To resolve this issues:
 
 In QtCreator Help->About Plugins, click on QbsProjectManager, and the restart QtCreator
 
-![QbsProjectManager](https://www.dropbox.com/s/pqrjf5dro8zmfb1/qbsProjectManager.png?dl=0)
+![QbsProjectManager](images/qbsProjectManager.png)
