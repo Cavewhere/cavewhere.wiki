@@ -8,27 +8,39 @@ The following platforms are support by this guide:
 This guide assumes you have no development software installed on your machine. If have development software install, such as Qt 5, you can probably skip several steps.
 
 ## Build Environment - Ubuntu 14.04 64bit
-1. Fire up a terminal 
-2. Install Developer tools
+1. **Fire up a terminal** 
+2. **Install Developer tools**
 
 Installs Dependancies (g++, clang, git):
 
 `sudo apt-get install build-essential clang-3.5 git` 
 
-3. Download Qt 
+3. **Download and Install Qt 5.3.1** 
 
-`wget http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-linux-x64-5.3.1.run`
-
-4. Install Qt
+    `wget http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-linux-x64-5.3.1.run`
 
     `chmod +x qt-opensource-linux-x64-5.3.1.run`
 
     `./qt-opensource-linux-x64-5.3.1.run`
 
+5. **Download and Install QtCreator 3.2.0 or greater (Optional)**
+
+By default, Qt 5.3.1 comes with QtCreator, unfortunately, it comes with on older version of QtCreator that doesn't support QBS as well as QtCreator. You will get QBS errors if a version of QtCreator less than version 3.2.0
+
+_Optional, but you'll have to install QBS and build on command-line instead_
+
+`wget http://download.qt-project.org/official_releases/qtcreator/3.2/3.2.0/qt-creator-opensource-linux-x86_64-3.2.0.run`
+
+`chmod +x qt-creator-opensource-linux-x86_64-3.2.0.run`
+
+`./qt-creator-opensource-linux-x86_64-3.2.0.run`
+
+
 Follow the dialog, by pressing "Next" a whole bunch of times. Once it has finished installing Qt and QtCreator will be install on your computer.
 
-5. Get cavewhere source:
-git clone git@github.com:Cavewhere/cavewhere.git
+5. **Get cavewhere source**
+
+`git clone git@github.com:Cavewhere/cavewhere.git`
 
 If this step fails to work and get the issue below. You need to setup a github account with the correct ssh keys. It's important to setup your cavewhere build with ssh for checking out submodules.
 
@@ -46,7 +58,7 @@ To resolve this issues:
 * Get a github account
 * Follow this [guide](https://help.github.com/articles/generating-ssh-keys) to setup you ssh keys
 
-6. Initialize and update all submodules
+6. **Initialize and update all submodules**
 
 `cd cavewhere`
 
@@ -54,8 +66,11 @@ To resolve this issues:
 
 `git submodule update`
 
-7. Enable QBS Plugin in QtCreator
+7. **Enable QBS Plugin in QtCreator**
 
 In QtCreator Help->About Plugins, click on QbsProjectManager, and the restart QtCreator
 
 ![QbsProjectManager](images/qbsProjectManager.png)
+
+8. **Setup Kit**
+
