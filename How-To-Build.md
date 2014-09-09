@@ -46,3 +46,16 @@ To resolve this issues:
 * Get a github account
 * Follow this [guide](https://help.github.com/articles/generating-ssh-keys) to setup you ssh keys
 
+6. Initialize and update all submodules
+
+`cd cavewhere`
+
+`git submodule init`
+
+`git submodule update`
+
+7. Enable QBS Plugin in QtCreator
+
+In QtCreator Help->About Plugins, click on QbsProjectManager, and the restart QtCreator
+
+![QbsProjectManager](https://www.dropbox.com/s/pqrjf5dro8zmfb1/qbsProjectManager.png?dl=0)
