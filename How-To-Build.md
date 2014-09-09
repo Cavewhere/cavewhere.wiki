@@ -11,9 +11,9 @@ This guide assumes you have no development software installed on your machine. I
 1. **Fire up a terminal** 
 2. **Install Developer tools**
 
-Installs Dependancies (g++, clang, git):
+Installs Dependancies (clang, git):
 
-`sudo apt-get install build-essential clang-3.5 git` 
+`sudo apt-get install clang-3.5 git` 
 
 3. **Download and Install Qt 5.3.1** 
 
