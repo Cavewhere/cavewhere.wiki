@@ -68,9 +68,31 @@ To resolve this issues:
 
 7. **Enable QBS Plugin in QtCreator**
 
-In QtCreator Help->About Plugins, click on QbsProjectManager, and the restart QtCreator
+In QtCreator **Help->About Plugins**, click on QbsProjectManager, and the restart QtCreator
 
 ![QbsProjectManager](images/qbsProjectManager.png)
 
 8. **Setup Kit**
 
+A kit stores the current Qt Version and compiler that your'll be building cavewhere off of. Because we install QtCreator as a standalone, we specify the Qt Version and Compiler. 
+
+First open, **Tools -> Options**
+Second Click on **Build & Run**
+Third Click on **Qt Versions**
+Forth Click on **Add..**
+Fifth find `qmake`. It should be in ~/Qt5.3.1/5.3/gcc_64/bin
+Six Press **Apply**
+
+In the **Kits** make sure it looks like this:
+
+9. **Open cavewhere.qbs**
+
+**File->Open**, then open cavewhere.qbs
+
+All *.pro are not maintained and you shouldn't use them.
+
+10. **Build Cavewhere**
+Ctrl+B or **Build->Build** Cavewhere or **Build->Build All**
+
+11. **Run Cavewhere**
+Cntl+R or **Build->Run**
