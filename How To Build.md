@@ -15,6 +15,30 @@ Installs Dependancies (clang, git):
 
 `sudo apt-get install clang-3.5 git` 
 
+3. **Install OpenGL Development Libraries**
+
+You can install Mesa Drivers, Nvidia drivers, or AMD drivers (choose one). 
+
+Mesa (software accelerated, use this one if you don't know)
+
+`sudo apt-get install mesa-common-dev`
+
+`sudo apt-get install libglu1-mesa-dev -y`
+
+Nvidia (for nvidia graphics cards only)
+
+`sudo apt-get install nvidia-current-dev`
+
+AMD (for AMD graphics cards only)
+
+[Guide to install AMD Graphics Drivers](https://help.ubuntu.com/community/BinaryDriverHowto/AMD)
+
+If you're running Ubuntu through Parallels, you'll have to update the symbolic link to 
+
+`sudo ln -s /var/lib/parallels-tools/.backup/.libgl/libGL.so.1.2.0 /usr/lib/x86_64-linux-gnu/mesa/libGL.so`
+
+If you OpenGL enviroment isn't setup correctly, you my have to change symbolic link `/usr/lib/x86_64-linux-gnu/mesa/libGL.so` to a linking error, when clang++ can't find `GL`
+
 3. **Download and Install Qt 5.3.1** 
 
     `wget http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-linux-x64-5.3.1.run`
