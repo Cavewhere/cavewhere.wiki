@@ -242,7 +242,7 @@ A kit stores the current Qt Version and compiler that your'll be building cavewh
 2. Click on **Build & Run**
 3. Click on **Qt Versions**
 4. Click on **Add..**
-5. find `qmake`. It should be in ~/Qt5.3.1/5.3/gcc_64/bin
+5. find `qmake`. It should be in ~/Qt5.3.1/5.3/clang/bin
 6. Press **Apply**
 
 ![QtVersions](images/QtVersion.png)
@@ -337,11 +337,11 @@ A kit stores the current Qt Version and compiler that your'll be building cavewh
 5. find `qmake`. It should be in C:\Qt\5.3\msvc2010_opengl\bin\
 6. Press **Apply**
 
-![QtVersions](images/QtVersion.png)
+![QtVersions](images/QtVersionWindows.png)
 
 In the **Kits** make sure it looks like this:
 
-![QtKits](images/kits.png)
+![QtKits](images/kitsWindows.png)
 
 ### Open cavewhere.qbs
 
