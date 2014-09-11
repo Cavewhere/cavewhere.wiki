@@ -2,7 +2,7 @@
 
 The following platforms are support by this guide:
 * [Ubuntu 14.04 64bit](https://github.com/Cavewhere/cavewhere/wiki/How-To-Build#build-environment---ubuntu-1404-64bit)
-* Mac OS X (10.8 or greater)
+* [Mac OS X (10.8 or greater)](https://github.com/Cavewhere/cavewhere/wiki/How-To-Build#mac-os-x)
 * Windows 7
 
 Build without Qt Creator using [QBS](https://github.com/Cavewhere/cavewhere/wiki/How-To-Build#building-on-command-line-with-qbs)
@@ -230,7 +230,7 @@ To resolve this issues:
 
 ### Enable QBS Plugin in QtCreator
 
-In QtCreator **Help->About Plugins**, click on QbsProjectManager, and the restart QtCreator
+In QtCreator **Qt Creator->About Plugins**, click on QbsProjectManager, and the restart QtCreator
 
 ![QbsProjectManager](images/qbsProjectManager.png)
 
@@ -238,7 +238,7 @@ In QtCreator **Help->About Plugins**, click on QbsProjectManager, and the restar
 
 A kit stores the current Qt Version and compiler that your'll be building cavewhere off of. Because we install QtCreator as a standalone, we specify the Qt Version and Compiler.
 
-1. Open, **Tools -> Options**
+1. Open, **Qt Creator -> Preferences...**
 2. Click on **Build & Run**
 3. Click on **Qt Versions**
 4. Click on **Add..**
