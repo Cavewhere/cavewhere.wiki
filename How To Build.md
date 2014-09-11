@@ -94,7 +94,7 @@ To resolve this issues:
 
 In QtCreator **Help->About Plugins**, click on QbsProjectManager, and the restart QtCreator
 
-!(QbsProjectManager)[images/qbsProjectManager.png]
+![QbsProjectManager](images/qbsProjectManager.png)
 
 ### Setup Kit
 
@@ -107,7 +107,7 @@ A kit stores the current Qt Version and compiler that your'll be building cavewh
 5. find `qmake`. It should be in ~/Qt5.3.1/5.3/gcc_64/bi
 6. Press **Apply**
 
-![QtVersions](images/QtVersions.png)
+![QtVersions](images/QtVersion.png)
 
 In the **Kits** make sure it looks like this:
 
