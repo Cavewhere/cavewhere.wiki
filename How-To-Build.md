@@ -111,7 +111,7 @@ A kit stores the current Qt Version and compiler that your'll be building cavewh
 
 In the **Kits** make sure it looks like this:
 
-!(QtKits)[images/kits.png]
+![QtKits](images/kits.png)
 
 ### Open cavewhere.qbs
 
