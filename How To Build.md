@@ -109,7 +109,7 @@ A kit stores the current Qt Version and compiler that your'll be building cavewh
 2. Click on **Build & Run**
 3. Click on **Qt Versions**
 4. Click on **Add..**
-5. find `qmake`. It should be in ~/Qt5.3.1/5.3/gcc_64/bi
+5. find `qmake`. It should be in ~/Qt5.3.1/5.3/gcc_64/bin
 6. Press **Apply**
 
 ![QtVersions](images/QtVersion.png)
@@ -168,3 +168,97 @@ qbs
 ### Run Cavewhere with QBS
 
 `qbs run --products Cavewhere`
+
+## Mac OS X
+### Install Developer tools
+
+1. Download and install XCode from the App Store.
+2. Install command line tools, [guide](http://stackoverflow.com/questions/9329243/xcode-4-4-and-later-install-command-line-tools)
+3. Open a termial and type `clang`
+
+You should get this output:
+
+```
+SauceMachine:~ vpicaver$ clang
+clang: error: no input files
+```
+
+### Install Git
+[Download Git](http://git-scm.com/download/mac)
+
+### Download and Install Qt 5.3.1
+
+[Download Qt 5.3.1](http://download.qt-project.org/official_releases/online_installers/qt-opensource-mac-x64-1.6.0-4-online.dmg)
+
+### Download and Install QtCreator 3.2.0 or greater (Optional)
+
+By default, Qt 5.3.1 comes with QtCreator, unfortunately, it comes with on older version of QtCreator that doesn't support QBS as well as QtCreator. You will get QBS errors if a version of QtCreator less than version 3.2.0
+
+_Optional, but you'll have to install QBS and build on command-line instead_
+
+[Download Qt 3.2.0](http://download.qt-project.org/official_releases/qtcreator/3.2/3.2.0/qt-creator-opensource-mac-x86_64-3.2.0.dmg)
+
+Follow the dialog, by pressing "Next" a whole bunch of times. Once it has finished installing Qt and QtCreator will be install on your computer.
+
+### Get cavewhere source
+
+`git clone git@github.com:Cavewhere/cavewhere.git`
+
+If this step fails to work and get the issue below. You need to setup a github account with the correct ssh keys. It's important to setup your cavewhere build with ssh for checking out submodules.
+
+    Cloning into 'cavewhere'...
+    The authenticity of host 'github.com (192.30.252.131)' can't be established.
+    RSA key fingerprint is 16:27:ac:a5:76:28:2d:36:63:1b:56:4d:eb:df:a6:48.
+    Are you sure you want to continue connecting (yes/no)? yes
+    Warning: Permanently added 'github.com,192.30.252.131' (RSA) to the list of known hosts.
+    Permission denied (publickey).
+    fatal: Could not read from remote repository
+
+    Please make sure you have the correct access rights and the repository exists.
+
+To resolve this issues:
+* Get a github account
+* Follow this [guide](https://help.github.com/articles/generating-ssh-keys) to setup you ssh keys
+
+### Initialize and update all submodules
+
+`cd cavewhere`
+
+`git submodule init`
+
+`git submodule update`
+
+### Enable QBS Plugin in QtCreator
+
+In QtCreator **Help->About Plugins**, click on QbsProjectManager, and the restart QtCreator
+
+![QbsProjectManager](images/qbsProjectManager.png)
+
+### Setup Kit
+
+A kit stores the current Qt Version and compiler that your'll be building cavewhere off of. Because we install QtCreator as a standalone, we specify the Qt Version and Compiler.
+
+1. Open, **Tools -> Options**
+2. Click on **Build & Run**
+3. Click on **Qt Versions**
+4. Click on **Add..**
+5. find `qmake`. It should be in ~/Qt5.3.1/5.3/gcc_64/bin
+6. Press **Apply**
+
+![QtVersions](images/QtVersion.png)
+
+In the **Kits** make sure it looks like this:
+
+![QtKits](images/kits.png)
+
+### Open cavewhere.qbs
+
+**File->Open**, then open cavewhere.qbs
+
+All *.pro are not maintained and you shouldn't use them.
+
+### Build Cavewhere
+Ctrl+B or **Build->Build** Cavewhere or **Build->Build All**
+
+### Run Cavewhere
+Cntl+R or **Build->Run**
