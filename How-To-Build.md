@@ -262,3 +262,95 @@ Ctrl+B or **Build->Build** Cavewhere or **Build->Build All**
 
 ### Run Cavewhere
 Cntl+R or **Build->Run**
+
+## Windows 7
+### Install Developer tools
+
+Download and Install [Visual C++ Studio 2010 Express](http://www.visualstudio.com/en-us/downloads#d-2010-express)
+
+### Install Git
+[Download Git](http://git-scm.com/download/win)
+
+Use all the default settings in the installer (press _Next_ a bunch of times).
+
+### Download and Install Qt 5.3.1
+
+[Download Qt 5.3.1](http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2010_opengl-5.3.1.exe)
+
+### Download and Install QtCreator 3.2.0 or greater (Optional)
+
+By default, Qt 5.3.1 comes with QtCreator, unfortunately, it comes with on older version of QtCreator that doesn't support QBS as well as QtCreator. You will get QBS errors if a version of QtCreator less than version 3.2.0
+
+_Optional, but you'll have to install QBS and build on [build on the command-line](https://github.com/Cavewhere/cavewhere/wiki/How-To-Build#building-on-the-command-line-with-qbs) instead_
+
+[Download Qt 3.2.0](http://download.qt-project.org/official_releases/qtcreator/3.2/3.2.0/qt-creator-opensource-windows-x86-3.2.0.exe)
+
+Follow the dialog, by pressing "Next" a whole bunch of times. Once it has finished installing Qt and QtCreator will be install on your computer.
+
+### Get cavewhere source
+
+In windows, the best way to run these commands is through _Git Bash_ and is located in _Start->All Programs->Git->Git Bash_.
+Get bash will create a termial window where you run git commands.
+
+`git clone git@github.com:Cavewhere/cavewhere.git`
+
+If this step fails to work and get the issue below. You need to setup a github account with the correct ssh keys. It's important to setup your cavewhere build with ssh for checking out submodules.
+
+    Cloning into 'cavewhere'...
+    The authenticity of host 'github.com (192.30.252.131)' can't be established.
+    RSA key fingerprint is 16:27:ac:a5:76:28:2d:36:63:1b:56:4d:eb:df:a6:48.
+    Are you sure you want to continue connecting (yes/no)? yes
+    Warning: Permanently added 'github.com,192.30.252.131' (RSA) to the list of known hosts.
+    Permission denied (publickey).
+    fatal: Could not read from remote repository
+
+    Please make sure you have the correct access rights and the repository exists.
+
+To resolve this issues:
+* Get a github account
+* Follow this [guide](https://help.github.com/articles/generating-ssh-keys) to setup you ssh keys
+
+You can setup your windows ssh keys inside of _Git Bash_.
+
+### Initialize and update all submodules
+
+`cd cavewhere`
+
+`git submodule init`
+
+`git submodule update`
+
+### Enable QBS Plugin in QtCreator
+
+In QtCreator **Help->About Plugins**, click on QbsProjectManager, and the restart QtCreator
+
+![QbsProjectManager](images/qbsProjectManager.png)
+
+### Setup Kit
+
+A kit stores the current Qt Version and compiler that your'll be building cavewhere off of. Because we install QtCreator as a standalone, we specify the Qt Version and Compiler.
+
+1. Open, **Tools -> Options**
+2. Click on **Build & Run**
+3. Click on **Qt Versions**
+4. Click on **Add..**
+5. find `qmake`. It should be in C:\Qt\5.3\msvc2010_opengl\bin\
+6. Press **Apply**
+
+![QtVersions](images/QtVersion.png)
+
+In the **Kits** make sure it looks like this:
+
+![QtKits](images/kits.png)
+
+### Open cavewhere.qbs
+
+**File->Open**, then open cavewhere.qbs
+
+All *.pro are not maintained and you shouldn't use them.
+
+### Build Cavewhere
+Ctrl+B or **Build->Build** Cavewhere or **Build->Build All**
+
+### Run Cavewhere
+Cntl+R or **Build->Run**
