@@ -130,45 +130,6 @@ Ctrl+B or **Build->Build** Cavewhere or **Build->Build All**
 ### Run Cavewhere
 Cntl+R or **Build->Run**
 
-## Building on the Command Line with QBS
-
-_If you want to develop on the command line without QtCreator (not recommended) you can build Cavewhere with qbs. This guide was targeted for Ubuntu but the same steps apply for windows and mac._ 
-
-### Download and Install QBS
-
-[QBS 1.3.0 Linux / Mac](http://download.qt-project.org/official_releases/qbs/1.3.0/qbs-1.3.0.src.tar.gz)
-
-```
-tar -zxvf qbs-1.3.0.src.tar.gz
-~/Qt5.3.1/5.3/gcc_64/bin/qmake qbs.pro
-make
-sudo make install
-```
-
-### Setup QBS
-For more details see QBS documentation for [Configuring](http://qt-project.org/doc/qbs-1.3/configuring.html) and [Managing Qt Versions](http://qt-project.org/doc/qbs-1.3/qt-versions.html)
-
-`qbs setup-toolchains --detect`
-
-`qbs setup-qt ~/Qt5.3.1/5.3/gcc_64/bin/qmake qt5-3-1`
-
-`qbs config profiles.qt5-3-1.baseProfile clang`
-
-`qbs config defaultProfile qt5-3-1`
-
-You have now setup up the _qt5-3-1_ profile with the clang compiler.
-
-### Building with QBS
-
-```
-cd cavewhere
-qbs
-```
-
-### Run Cavewhere with QBS
-
-`qbs run --products Cavewhere`
-
 ## Mac OS X
 ### Install Developer tools
 
@@ -354,3 +315,42 @@ Ctrl+B or **Build->Build** Cavewhere or **Build->Build All**
 
 ### Run Cavewhere
 Cntl+R or **Build->Run**
+
+## Building on the Command Line with QBS
+
+_If you want to develop on the command line without QtCreator (not recommended) you can build Cavewhere with qbs. This guide was targeted for Ubuntu but the same steps apply for windows and mac._ 
+
+### Download and Install QBS
+
+[QBS 1.3.0 Linux / Mac](http://download.qt-project.org/official_releases/qbs/1.3.0/qbs-1.3.0.src.tar.gz)
+
+```
+tar -zxvf qbs-1.3.0.src.tar.gz
+~/Qt5.3.1/5.3/gcc_64/bin/qmake qbs.pro
+make
+sudo make install
+```
+
+### Setup QBS
+For more details see QBS documentation for [Configuring](http://qt-project.org/doc/qbs-1.3/configuring.html) and [Managing Qt Versions](http://qt-project.org/doc/qbs-1.3/qt-versions.html)
+
+`qbs setup-toolchains --detect`
+
+`qbs setup-qt ~/Qt5.3.1/5.3/gcc_64/bin/qmake qt5-3-1`
+
+`qbs config profiles.qt5-3-1.baseProfile clang`
+
+`qbs config defaultProfile qt5-3-1`
+
+You have now setup up the _qt5-3-1_ profile with the clang compiler.
+
+### Building with QBS
+
+```
+cd cavewhere
+qbs
+```
+
+### Run Cavewhere with QBS
+
+`qbs run --products Cavewhere`
