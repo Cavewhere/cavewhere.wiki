@@ -3,7 +3,7 @@
 The following platforms are support by this guide:
 * [Ubuntu 14.04 64bit](https://github.com/Cavewhere/cavewhere/wiki/How-To-Build#build-environment---ubuntu-1404-64bit)
 * [Mac OS X (10.8 or greater)](https://github.com/Cavewhere/cavewhere/wiki/How-To-Build#mac-os-x)
-* Windows 7
+* [Windows 7](https://github.com/Cavewhere/cavewhere/wiki/How-To-Build#windows-7)
 
 Build without Qt Creator using [QBS](https://github.com/Cavewhere/cavewhere/wiki/How-To-Build#building-on-command-line-with-qbs)
 
