@@ -8,14 +8,14 @@ The following platforms are support by this guide:
 This guide assumes you have no development software installed on your machine. If have development software install, such as Qt 5, you can probably skip several steps.
 
 ## Build Environment - Ubuntu 14.04 64bit
-1. **Fire up a terminal** 
-2. **Install Developer tools**
+### Fire up a terminal  
+### Install Developer tools
 
 Installs Dependancies (clang, git):
 
 `sudo apt-get install clang-3.5 git` 
 
-3. **Install OpenGL Development Libraries**
+### Install OpenGL Development Libraries
 
 You can install Mesa Drivers, Nvidia drivers, or AMD drivers (choose one). 
 
@@ -39,7 +39,7 @@ If you're running Ubuntu through Parallels, you'll have to update the symbolic l
 
 If you OpenGL enviroment isn't setup correctly, you my have to change symbolic link `/usr/lib/x86_64-linux-gnu/mesa/libGL.so` to a linking error, when clang++ can't find `GL`
 
-3. **Download and Install Qt 5.3.1** 
+### Download and Install Qt 5.3.1
 
     `wget http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-linux-x64-5.3.1.run`
 
@@ -47,7 +47,7 @@ If you OpenGL enviroment isn't setup correctly, you my have to change symbolic l
 
     `./qt-opensource-linux-x64-5.3.1.run`
 
-5. **Download and Install QtCreator 3.2.0 or greater (Optional)**
+### Download and Install QtCreator 3.2.0 or greater (Optional)
 
 By default, Qt 5.3.1 comes with QtCreator, unfortunately, it comes with on older version of QtCreator that doesn't support QBS as well as QtCreator. You will get QBS errors if a version of QtCreator less than version 3.2.0
 
@@ -62,7 +62,7 @@ _Optional, but you'll have to install QBS and build on command-line instead_
 
 Follow the dialog, by pressing "Next" a whole bunch of times. Once it has finished installing Qt and QtCreator will be install on your computer.
 
-5. **Get cavewhere source**
+### Get cavewhere source
 
 `git clone git@github.com:Cavewhere/cavewhere.git`
 
@@ -82,7 +82,7 @@ To resolve this issues:
 * Get a github account
 * Follow this [guide](https://help.github.com/articles/generating-ssh-keys) to setup you ssh keys
 
-6. **Initialize and update all submodules**
+### Initialize and update all submodules
 
 `cd cavewhere`
 
@@ -90,33 +90,37 @@ To resolve this issues:
 
 `git submodule update`
 
-7. **Enable QBS Plugin in QtCreator**
+### Enable QBS Plugin in QtCreator
 
 In QtCreator **Help->About Plugins**, click on QbsProjectManager, and the restart QtCreator
 
 ![QbsProjectManager](images/qbsProjectManager.png)
 
-8. **Setup Kit**
+### Setup Kit
 
 A kit stores the current Qt Version and compiler that your'll be building cavewhere off of. Because we install QtCreator as a standalone, we specify the Qt Version and Compiler. 
 
-First open, **Tools -> Options**
-Second Click on **Build & Run**
-Third Click on **Qt Versions**
-Forth Click on **Add..**
-Fifth find `qmake`. It should be in ~/Qt5.3.1/5.3/gcc_64/bin
-Six Press **Apply**
+1. Open, **Tools -> Options**
+2. Click on **Build & Run**
+3. Click on **Qt Versions**
+4. Click on **Add..**
+5. find `qmake`. It should be in ~/Qt5.3.1/5.3/gcc_64/bi
+6. Press **Apply**
+
+!(QtVersions)[images/QtVersions.png]
 
 In the **Kits** make sure it looks like this:
 
-9. **Open cavewhere.qbs**
+!(QtKits)[images/kits.png]
+
+### Open cavewhere.qbs
 
 **File->Open**, then open cavewhere.qbs
 
 All *.pro are not maintained and you shouldn't use them.
 
-10. **Build Cavewhere**
+### Build Cavewhere
 Ctrl+B or **Build->Build** Cavewhere or **Build->Build All**
 
-11. **Run Cavewhere**
+### Run Cavewhere
 Cntl+R or **Build->Run**
