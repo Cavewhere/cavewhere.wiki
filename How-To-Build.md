@@ -1,4 +1,4 @@
-# How to Guide to building Cavewhere (Work in progress) 
+# How to Guide to building Cavewhere
 
 The following platforms are support by this guide:
 * [Ubuntu 14.04 64bit](https://github.com/Cavewhere/cavewhere/wiki/How-To-Build#build-environment---ubuntu-1404-64bit)
