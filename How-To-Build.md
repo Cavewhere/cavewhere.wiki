@@ -5,7 +5,7 @@ The following platforms are support by this guide:
 * [Mac OS X (10.8 or greater)](https://github.com/Cavewhere/cavewhere/wiki/How-To-Build#mac-os-x)
 * [Windows 7](https://github.com/Cavewhere/cavewhere/wiki/How-To-Build#windows-7)
 
-Build without Qt Creator and instead use the command line using [QBS](https://github.com/Cavewhere/cavewhere/wiki/How-To-Build#building-on-command-line-with-qbs)
+Build without Qt Creator and instead use the command line using [QBS](https://github.com/Cavewhere/cavewhere/wiki/How-To-Build#building-on-the-command-line-with-qbs)
 
 This guide assumes you have no development software installed on your machine. If have development software install, such as Qt 5, you can probably skip several steps.
 
