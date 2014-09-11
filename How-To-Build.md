@@ -130,7 +130,7 @@ Ctrl+B or **Build->Build** Cavewhere or **Build->Build All**
 ### Run Cavewhere
 Cntl+R or **Build->Run**
 
-## Building on Command Line with QBS
+## Building on the Command Line with QBS
 
 _If you want to develop on the command line without QtCreator (not recommended) you can build Cavewhere with qbs. This guide was targeted for Ubuntu but the same steps apply for windows and mac._ 
 
