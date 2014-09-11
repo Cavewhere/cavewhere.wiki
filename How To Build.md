@@ -194,7 +194,7 @@ clang: error: no input files
 
 By default, Qt 5.3.1 comes with QtCreator, unfortunately, it comes with on older version of QtCreator that doesn't support QBS as well as QtCreator. You will get QBS errors if a version of QtCreator less than version 3.2.0
 
-_Optional, but you'll have to install QBS and build on command-line instead_
+_Optional, but you'll have to install QBS and build on [build on the command-line](https://github.com/Cavewhere/cavewhere/wiki/How-To-Build#building-on-the-command-line-with-qbs) instead_
 
 [Download Qt 3.2.0](http://download.qt-project.org/official_releases/qtcreator/3.2/3.2.0/qt-creator-opensource-mac-x86_64-3.2.0.dmg)
 
