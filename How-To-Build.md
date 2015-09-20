@@ -18,7 +18,7 @@ _Although this guide is written for Ubuntu, you probably can easily port the ste
 
 Installs Dependancies (clang, git):
 
-`sudo apt-get install clang-3.5 build-essential git` 
+`sudo apt-get install clang-3.5 build-essential git`libc++1 libc++-dev 
 
 ### Install OpenGL Development Libraries
 
