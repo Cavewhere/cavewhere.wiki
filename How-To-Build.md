@@ -44,28 +44,17 @@ If you're running Ubuntu through Parallels, you'll have to update the symbolic l
 
 If you OpenGL enviroment isn't setup correctly, you my have to change symbolic link `/usr/lib/x86_64-linux-gnu/mesa/libGL.so` to a linking error, when clang++ can't find `GL`
 
-### Download and Install Qt 5.3.1
+### Download and Install Qt (get the latest)
 
-`wget http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-linux-x64-5.3.1.run`
+`wget http://download.qt.io/official_releases/online_installers/qt-unified-linux-x64-online.run`
 
-`chmod +x qt-opensource-linux-x64-5.3.1.run`
+`chmod +x qt-unified-linux-x64-online.run`
 
-`./qt-opensource-linux-x64-5.3.1.run`
+`./qt-unified-linux-x64-online.run` For local user only (use sudo for global)
 
-### Download and Install QtCreator 3.2.0 or greater (Optional)
+### Download and Install QtCreator (Optional)
 
-By default, Qt 5.3.1 comes with QtCreator, unfortunately, it comes with on older version of QtCreator that doesn't support QBS as well as QtCreator. You will get QBS errors if a version of QtCreator less than version 3.2.0
-
-_Optional, but you'll have to install QBS and [build on the command-line](https://github.com/Cavewhere/cavewhere/wiki/How-To-Build#building-on-the-command-line-with-qbs) instead_
-
-`wget http://download.qt-project.org/official_releases/qtcreator/3.2/3.2.0/qt-creator-opensource-linux-x86_64-3.2.0.run`
-
-`chmod +x qt-creator-opensource-linux-x86_64-3.2.0.run`
-
-`./qt-creator-opensource-linux-x86_64-3.2.0.run`
-
-
-Follow the dialog, by pressing "Next" a whole bunch of times. Once it has finished installing Qt and QtCreator will be install on your computer.
+By default, Qt with QtCreator
 
 ### Get cavewhere source
 
@@ -94,29 +83,6 @@ To resolve this issues:
 `git submodule init`
 
 `git submodule update`
-
-### Enable QBS Plugin in QtCreator
-
-In QtCreator **Help->About Plugins**, click on QbsProjectManager, and the restart QtCreator
-
-![QbsProjectManager](images/qbsProjectManager.png)
-
-### Setup Kit
-
-A kit stores the current Qt Version and compiler that your'll be building cavewhere off of. Because we install QtCreator as a standalone, we specify the Qt Version and Compiler. 
-
-1. Open, **Tools -> Options**
-2. Click on **Build & Run**
-3. Click on **Qt Versions**
-4. Click on **Add..**
-5. find `qmake`. It should be in ~/Qt5.3.1/5.3/gcc_64/bin
-6. Press **Apply**
-
-![QtVersions](images/QtVersion.png)
-
-In the **Kits** make sure it looks like this:
-
-![QtKits](images/kits.png)
 
 ### Open cavewhere.qbs
 
@@ -147,19 +113,13 @@ clang: error: no input files
 ### Install Git
 [Download Git](http://git-scm.com/download/mac)
 
-### Download and Install Qt 5.3.1
+### Download and Install Qt (Get the latest)
 
-[Download Qt 5.3.1](http://download.qt-project.org/official_releases/online_installers/qt-opensource-mac-x64-1.6.0-4-online.dmg)
+[Download Qt](http://www.qt.io/download)
 
-### Download and Install QtCreator 3.2.0 or greater (Optional)
+### Download and Install QtCreator (Optional)
 
-By default, Qt 5.3.1 comes with QtCreator, unfortunately, it comes with on older version of QtCreator that doesn't support QBS as well as QtCreator. You will get QBS errors if a version of QtCreator less than version 3.2.0
-
-_Optional, but you'll have to install QBS and build on [build on the command-line](https://github.com/Cavewhere/cavewhere/wiki/How-To-Build#building-on-the-command-line-with-qbs) instead_
-
-[Download Qt 3.2.0](http://download.qt-project.org/official_releases/qtcreator/3.2/3.2.0/qt-creator-opensource-mac-x86_64-3.2.0.dmg)
-
-Follow the dialog, by pressing "Next" a whole bunch of times. Once it has finished installing Qt and QtCreator will be install on your computer.
+By default, Qt comes with QtCreator.
 
 ### Get cavewhere source
 
@@ -189,27 +149,6 @@ To resolve this issues:
 
 `git submodule update`
 
-### Enable QBS Plugin in QtCreator
-
-In QtCreator **Qt Creator->About Plugins**, click on QbsProjectManager, and the restart QtCreator
-
-![QbsProjectManager](images/qbsProjectManager.png)
-
-### Setup Kit
-
-A kit stores the current Qt Version and compiler that your'll be building cavewhere off of. Because we install QtCreator as a standalone, we specify the Qt Version and Compiler.
-
-1. Open, **Qt Creator -> Preferences...**
-2. Click on **Build & Run**
-3. Click on **Qt Versions**
-4. Click on **Add..**
-5. find `qmake`. It should be in ~/Qt5.3.1/5.3/clang/bin
-6. Press **Apply**
-
-![QtVersions](images/QtVersion.png)
-
-In the **Kits** make sure it looks like this:
-
 ![QtKits](images/kits.png)
 
 ### Open cavewhere.qbs
@@ -227,26 +166,20 @@ Cntl+R or **Build->Run**
 ## Windows 7
 ### Install Developer tools
 
-Download and Install [Visual C++ Studio 2010 Express](http://www.visualstudio.com/en-us/downloads#d-2010-express)
+Download and Install [Visual C++ Studio 2012 Express](https://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx)
 
 ### Install Git
 [Download Git](http://git-scm.com/download/win)
 
 Use all the default settings in the installer (press _Next_ a bunch of times).
 
-### Download and Install Qt 5.3.1
+### Download and Install Qt
 
-[Download Qt 5.3.1](http://download.qt-project.org/official_releases/qt/5.3/5.3.1/qt-opensource-windows-x86-msvc2010_opengl-5.3.1.exe)
+[Download Qt](http://www.qt.io/download)
 
-### Download and Install QtCreator 3.2.0 or greater (Optional)
+### Download and Install QtCreator (Optional)
 
-By default, Qt 5.3.1 comes with QtCreator, unfortunately, it comes with on older version of QtCreator that doesn't support QBS as well as QtCreator. You will get QBS errors if a version of QtCreator less than version 3.2.0
-
-_Optional, but you'll have to install QBS and build on [build on the command-line](https://github.com/Cavewhere/cavewhere/wiki/How-To-Build#building-on-the-command-line-with-qbs) instead_
-
-[Download Qt 3.2.0](http://download.qt-project.org/official_releases/qtcreator/3.2/3.2.0/qt-creator-opensource-windows-x86-3.2.0.exe)
-
-Follow the dialog, by pressing "Next" a whole bunch of times. Once it has finished installing Qt and QtCreator will be install on your computer.
+By default, Qt comes with QtCreator
 
 ### Get cavewhere source
 
@@ -281,29 +214,6 @@ You can setup your windows ssh keys inside of _Git Bash_.
 
 `git submodule update`
 
-### Enable QBS Plugin in QtCreator
-
-In QtCreator **Help->About Plugins**, click on QbsProjectManager, and the restart QtCreator
-
-![QbsProjectManager](images/qbsProjectManager.png)
-
-### Setup Kit
-
-A kit stores the current Qt Version and compiler that your'll be building cavewhere off of. Because we install QtCreator as a standalone, we specify the Qt Version and Compiler.
-
-1. Open, **Tools -> Options**
-2. Click on **Build & Run**
-3. Click on **Qt Versions**
-4. Click on **Add..**
-5. find `qmake`. It should be in C:\Qt\5.3\msvc2010_opengl\bin\
-6. Press **Apply**
-
-![QtVersions](images/QtVersionWindows.png)
-
-In the **Kits** make sure it looks like this:
-
-![QtKits](images/kitsWindows.png)
-
 ### Open cavewhere.qbs
 
 **File->Open**, then open cavewhere.qbs
@@ -322,11 +232,11 @@ _If you want to develop on the command line without QtCreator (not recommended) 
 
 ### Download and Install QBS
 
-[QBS 1.3.0 Linux / Mac](http://download.qt-project.org/official_releases/qbs/1.3.0/qbs-1.3.0.src.tar.gz)
+[QBS Linux / Mac](http://www.qt.io/download)
 
 ```
-tar -zxvf qbs-1.3.0.src.tar.gz
-~/Qt5.3.1/5.3/gcc_64/bin/qmake qbs.pro
+tar -zxvf qbs-VERSION.src.tar.gz
+~/PATH_TO_QT_INSTALL/bin/qmake qbs.pro
 make
 sudo make install
 ```
@@ -336,13 +246,13 @@ For more details see QBS documentation for [Configuring](http://qt-project.org/d
 
 `qbs setup-toolchains --detect`
 
-`qbs setup-qt ~/Qt5.3.1/5.3/gcc_64/bin/qmake qt5-3-1`
+`qbs setup-qt ~/PATH_TO_QT_INSTALL/bin/qmake qt5-3-1`
 
-`qbs config profiles.qt5-3-1.baseProfile clang`
+`qbs config profiles.qt5-5-1.baseProfile clang`
 
-`qbs config defaultProfile qt5-3-1`
+`qbs config defaultProfile qt5-5-1`
 
-You have now setup up the _qt5-3-1_ profile with the clang compiler.
+You have now setup up the _qt5-5-1_ profile with the clang compiler.
 
 ### Building with QBS
 
