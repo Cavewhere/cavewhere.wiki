@@ -128,6 +128,14 @@ This provides:
 
 ---
 
+## Restart the computer
+
+Rosetta will have all sorts of weird errors without a restart. 
+
+```bash
+sudo init 6
+```
+
 ## Running the CaveWhere AppImage
 
 The CaveWhere AppImage **does not need to be copied**. It can be run **in place**, as long as it is executable and located on a filesystem that supports execution.
@@ -167,6 +175,8 @@ To inspect x86_64 dependencies correctly:
 ```bash
 /media/psf/RosettaLinux/rosetta /lib64/ld-linux-x86-64.so.2 --list ./usr/bin/CaveWhere
 ```
+
+
 
 ---
 
