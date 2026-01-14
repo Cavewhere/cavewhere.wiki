@@ -36,18 +36,6 @@ Parallels exposes Rosetta to Linux at:
 /media/psf/RosettaLinux/rosetta
 ```
 
----
-
-## Enable binfmt support
-
-```bash
-sudo apt update
-sudo apt install -y systemd-binfmt
-sudo systemctl enable --now systemd-binfmt
-```
-
----
-
 ## Register Rosetta with systemd-binfmt
 
 This registers Rosetta as the handler for **x86_64 ELF binaries only**, including ET_DYN / PIE binaries such as AppImages.
