@@ -17,8 +17,8 @@ The setup enables transparent execution via `systemd-binfmt` and installs all re
 - Ubuntu 24.04 (ARM / aarch64)
 - **Sufficient RAM**
   - 2 GB caused Rosetta `mmap` / AOT failures
-  - **12 GB worked reliably**
-  - The exact lower limit is unknown, but **8–12 GB is strongly recommended**
+  - **4 GB worked reliably**
+  - The exact lower limit is unknown, but **4–12 GB is strongly recommended**
 
 ---
 
@@ -137,6 +137,13 @@ sudo init 6
 ```
 
 ## Running the CaveWhere AppImage
+The CaveWhere AppImage **does not need to be copied**. It can be run **in place**, as long as it is executable and located on a filesystem that supports execution.
+
+Start systemd-binfmt
+
+```bash
+sudo /usr/lib/systemd/systemd-binfmt
+```
 
 The CaveWhere AppImage **does not need to be copied**. It can be run **in place**, as long as it is executable and located on a filesystem that supports execution.
 
@@ -176,7 +183,20 @@ To inspect x86_64 dependencies correctly:
 /media/psf/RosettaLinux/rosetta /lib64/ld-linux-x86-64.so.2 --list ./usr/bin/CaveWhere
 ```
 
+##Systemd-binfmt not running
 
+This happens after a restart the error:
+
+```bash
+./CaveWhere-x86_64-3.AppImage 
+bash: ./CaveWhere-x86_64-3.AppImage: cannot execute binary file: Exec format error
+```
+
+Start systemd-binfmt
+
+```bash
+sudo /usr/lib/systemd/systemd-binfmt
+```
 
 ---
 
