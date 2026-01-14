@@ -84,7 +84,8 @@ sudo apt update
 sudo apt install -y \
   libglx0:amd64 \
   libgl1:amd64 \
-  libegl1:amd64
+  libegl1:amd64 \
+  libopengl0:amd64
 ```
 
 ### X11 and windowing (amd64)
