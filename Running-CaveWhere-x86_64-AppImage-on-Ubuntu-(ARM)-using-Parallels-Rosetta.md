@@ -17,8 +17,8 @@ The setup enables transparent execution via `systemd-binfmt` and installs all re
 - Ubuntu 24.04 (ARM / aarch64)
 - **Sufficient RAM**
   - 2 GB caused Rosetta `mmap` / AOT failures
-  - **4 GB worked reliably**
-  - The exact lower limit is unknown, but **4–12 GB is strongly recommended**
+  - **12gb (12288mb) worked reliably**
+  - The exact lower limit is unknown, but >12 GB is strongly recommended**
 
 ---
 
